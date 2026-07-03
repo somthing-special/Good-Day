@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Good Morning Fariha ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+<div id="hearts"></div>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<span class="morning">
+
+☀️ Good Morning
+
+</span>
+
+<h1>
+
+Fariha ❤️
+
+</h1>
+
+<p>
+
+I hope your morning starts with happiness,
+
+your heart stays peaceful,
+
+and your beautiful smile never fades.
+
+May today become one of your happiest days.
+
+🌸 Have a Beautiful Day 🌸
+
+</p>
+
+<a href="#bouquets" class="start-btn">
+
+Open My Flowers 💐
+
+</a>
+
+</div>
+
+<div class="hero-flower">
+
+<div class="main-bouquet">
+
+<div class="flower one"></div>
+<div class="flower two"></div>
+<div class="flower three"></div>
+<div class="flower four"></div>
+<div class="flower five"></div>
+
+<div class="stem"></div>
+
+<div class="paper"></div>
+
+<div class="ribbon"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= BOUQUETS ================= -->
+
+<section id="bouquets">
+
+<h2>
+
+Flowers Just For You 🌸
+
+</h2>
+
+<p>
+
+Every flower has a special wish waiting for you.
+
+</p>
+
+<div class="bouquet-grid">
+    <!-- ===== Bouquet 1 ===== -->
+
+<div class="bouquet-card">
+
+    <div class="bouquet rose">
+
+        <div class="petal p1"></div>
+        <div class="petal p2"></div>
+        <div class="petal p3"></div>
+        <div class="petal p4"></div>
+        <div class="center"></div>
+
+        <div class="leaf left"></div>
+        <div class="leaf right"></div>
+
+        <div class="stem"></div>
+
+        <div class="wrap"></div>
+
+        <div class="bow"></div>
+
+    </div>
+
+    <h3>🌹 Red Rose</h3>
+
+    <p>
+        You make every morning beautiful.
+    </p>
+
+    <button onclick="showWish(1)">
+        Open Wish ❤️
+    </button>
+
+</div>
+
+<!-- ===== Bouquet 2 ===== -->
+
+<div class="bouquet-card">
+
+    <div class="bouquet tulip">
+
+        <div class="petal p1"></div>
+        <div class="petal p2"></div>
+        <div class="petal p3"></div>
+
+        <div class="leaf left"></div>
+        <div class="leaf right"></div>
+
+        <div class="stem"></div>
+
+        <div class="wrap"></div>
+
+        <div class="bow"></div>
+
+    </div>
+
+    <h3>🌷 Pink Tulip</h3>
+
+    <p>
+        Thank you for making my life colorful.
+    </p>
+
+    <button onclick="showWish(2)">
+        Open Wish ❤️
+    </button>
+
+</div>
+
+<!-- ===== Bouquet 3 ===== -->
+
+<div class="bouquet-card">
+
+    <div class="bouquet sunflower">
+
+        <div class="petal-ring"></div>
+
+        <div class="center big"></div>
+
+        <div class="stem"></div>
+
+        <div class="leaf left"></div>
+
+        <div class="leaf right"></div>
+
+        <div class="wrap"></div>
+
+        <div class="bow"></div>
+
+    </div>
+
+    <h3>🌻 Sunflower</h3>
+
+    <p>
+        Keep smiling forever.
+    </p>
+
+    <button onclick="showWish(3)">
+        Open Wish ❤️
+    </button>
+
+</div>
+
+<!-- ===== Bouquet 4 ===== -->
+
+<div class="bouquet-card">
+
+    <div class="bouquet lily">
+
+        <div class="petal p1"></div>
+        <div class="petal p2"></div>
+        <div class="petal p3"></div>
+        <div class="petal p4"></div>
+        <div class="petal p5"></div>
+
+        <div class="center"></div>
+
+        <div class="stem"></div>
+
+        <div class="wrap"></div>
+
+        <div class="bow"></div>
+
+    </div>
+
+    <h3>🤍 White Lily</h3>
+
+    <p>
+        May your heart stay peaceful.
+    </p>
+
+    <button onclick="showWish(4)">
+        Open Wish ❤️
+    </button>
+
+</div>
+
+<!-- ===== Bouquet 5 ===== -->
+
+<div class="bouquet-card">
+
+    <div class="bouquet lavender">
+
+        <div class="lav l1"></div>
+        <div class="lav l2"></div>
+        <div class="lav l3"></div>
+        <div class="lav l4"></div>
+
+        <div class="stem"></div>
+
+        <div class="wrap"></div>
+
+        <div class="bow"></div>
+
+    </div>
+
+    <h3>💜 Lavender</h3>
+
+    <p>
+        You'll always have a special place in my heart.
+    </p>
+
+    <button onclick="showWish(5)">
+        Open Wish ❤️
+    </button>
+
+</div>
+
+</div>
+
+</section>
+<!-- ========================= -->
+<!-- WISH POPUP -->
+<!-- ========================= -->
+
+<div class="popup" id="popup">
+
+    <div class="popup-card">
+
+        <span class="close" onclick="closeWish()">&times;</span>
+
+        <h2 id="wishTitle">🌸 A Flower For You</h2>
+
+        <p id="wishText">
+
+            Every flower carries a little piece of my heart.
+
+        </p>
+
+    </div>
+
+</div>
+
+<!-- ========================= -->
+<!-- FINAL MESSAGE -->
+<!-- ========================= -->
+
+<section class="love-section">
+
+    <div class="love-card">
+
+        <h2>💌 One Last Message</h2>
+
+        <p>
+
+            Dear Fariha,
+
+            I don't need a special reason to wish you a beautiful day.
+
+            Seeing you happy is enough to make my day brighter.
+
+            I hope today's sunshine brings peace,
+            happiness,
+            success,
+            and countless smiles into your life.
+
+            Whenever you feel tired,
+            just remember—
+
+            Somewhere,
+            someone is sincerely praying for your happiness.
+
+            🌸 Stay Happy
+            ❤️ Stay Blessed
+            ☀️ Keep Smiling
+
+        </p>
+
+        <h3>
+
+            Have A Wonderful Morning ❤️
+
+        </h3>
+
+    </div>
+
+</section>
+
+<!-- ========================= -->
+<!-- FOOTER -->
+<!-- ========================= -->
+
+<footer>
+
+    <p>
+
+        Made with ❤️ Especially For Fariha
+
+    </p>
+
+</footer>
+
+<!-- ========================= -->
+<!-- OPTIONAL MUSIC -->
+<!-- ========================= -->
+
+<audio id="bgMusic" loop>
+
+    <source src="music.mp3" type="audio/mpeg">
+
+</audio>
+
+<!-- ========================= -->
+<!-- SCRIPT -->
+<!-- ========================= -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
